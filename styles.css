@@ -1,0 +1,223 @@
+/* RESET BÁSICO */
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+/* VARIÁVEIS DE COR E TIPOGRAFIA */
+:root {
+	--color-dark: #0a0a0a; /* Preto profundo para o fundo */
+	--color-accent: #3498db; /* Azul Suave (Clássico/Minimalista) */
+	--color-light: #f0f0f0; /* Branco Suave */
+	--color-text: #b0b0b0; /* Cinza para texto secundário */
+	--font-family: "Montserrat", sans-serif;
+}
+
+body {
+	font-family: var(--font-family);
+	background-color: var(--color-dark);
+	color: var(--color-light);
+	line-height: 1.6;
+	padding-top: 80px;
+	position: relative;
+	/* Fundo tecnológico em azul suave (aplicado a todo o body) */
+	background-image: radial-gradient(
+			circle at 50% 50%,
+			rgba(52, 152, 219, 0.1) 0%,
+			rgba(10, 10, 10, 1) 70%
+		),
+		url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:rgb(52,152,219);stop-opacity:0.2" /><stop offset="100%" style="stop-color:rgb(255,255,255);stop-opacity:0.05" /></linearGradient></defs><path fill="none" stroke="url(#g)" stroke-width="0.1" opacity="0.4" d="M0,50 C20,10 80,90 100,50 L100,0 L0,0 Z M0,100 L100,100 L100,50 C80,90 20,10 0,50 Z" /></svg>');
+	background-size: cover;
+	background-attachment: fixed;
+}
+
+.container {
+	width: 90%;
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 0 15px;
+}
+
+/* HEADER/NAVBAR */
+header {
+	background: rgba(10, 10, 10, 0.95);
+	padding: 15px 0;
+	position: fixed;
+	width: 100%;
+	top: 0;
+	z-index: 1000;
+	border-bottom: 2px solid var(--color-accent);
+}
+
+header .container {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.logo {
+	font-size: 1.6em;
+	font-weight: 700;
+	color: var(--color-accent);
+}
+
+nav ul {
+	list-style: none;
+	display: flex;
+}
+
+nav ul li a {
+	color: var(--color-light);
+	text-decoration: none;
+	margin-left: 20px;
+	font-weight: 400;
+	transition: color 0.3s;
+	letter-spacing: 0.5px;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+	color: var(--color-accent);
+	border-bottom: 2px solid var(--color-accent);
+	padding-bottom: 3px;
+}
+
+/* SEÇÃO PRINCIPAL E ALINHAMENTO */
+main {
+	min-height: calc(100vh - 140px);
+	padding: 40px 0;
+}
+
+.content-section {
+	padding: 60px 0;
+	text-align: center; /* Alinha o bloco content-block, títulos e botões no centro */
+}
+
+.content-section h2 {
+	font-size: 2.2em;
+	color: var(--color-accent);
+	margin-bottom: 25px;
+	border-bottom: 3px solid var(--color-accent);
+	display: inline-block;
+	padding-bottom: 5px;
+	font-weight: 700;
+}
+
+/* CENTRALIZAÇÃO CORRIGIDA: Bloco de Texto/Lista */
+.content-block {
+	text-align: left; /* O texto DENTRO do bloco flui da esquerda para a direita */
+	margin: 0 auto; /* CRUCIAL: Centraliza o bloco content-block na horizontal */
+	max-width: 800px;
+}
+
+.content-section p,
+.content-section ul {
+	margin-bottom: 20px;
+	font-size: 1.05em;
+	color: var(--color-text);
+}
+
+.content-section ul {
+	list-style: square;
+	padding-left: 20px;
+	color: var(--color-light);
+}
+
+.content-section ul li {
+	margin-bottom: 8px;
+	color: var(--color-text);
+}
+
+.content-section ul li strong {
+	color: var(--color-light);
+}
+
+/* BOTÃO CTA */
+.cta-button {
+	display: inline-block;
+	padding: 10px 25px;
+	background-color: var(--color-accent);
+	color: var(--color-dark);
+	text-decoration: none;
+	border-radius: 4px;
+	font-weight: 700;
+	transition: background-color 0.3s, transform 0.3s;
+	border: 2px solid var(--color-accent);
+	margin-top: 10px;
+}
+
+.cta-button:hover {
+	background-color: transparent;
+	color: var(--color-accent);
+	transform: translateY(-1px);
+}
+
+/* FOOTER (Rodapé) */
+footer {
+	background-color: var(--color-dark);
+	padding: 20px 0;
+	text-align: center;
+	font-size: 0.9em;
+	border-top: 1px solid rgba(52, 152, 219, 0.2);
+}
+
+footer p {
+	color: var(--color-text);
+	line-height: 1.4;
+}
+
+/* SEÇÃO HOME/HERO */
+.hero {
+	min-height: calc(100vh - 80px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+.hero-content {
+	position: relative;
+	z-index: 2;
+	max-width: 700px;
+	padding: 20px;
+}
+
+.hero h1 {
+	font-size: 4em;
+	margin-bottom: 5px;
+	letter-spacing: 3px;
+	color: var(--color-accent);
+}
+
+.hero h2 {
+	font-size: 2.5em;
+	font-weight: 400;
+	margin-bottom: 30px;
+}
+
+/* FORMULÁRIO DE CONTATO (Ajustado e Centralizado) */
+.contact-form form {
+	display: flex;
+	flex-direction: column;
+	max-width: 400px;
+	margin: 30px auto 0; /* GARANTE A CENTRALIZAÇÃO DO FORMULÁRIO */
+}
+
+.contact-form input,
+.contact-form textarea {
+	padding: 15px;
+	margin-bottom: 15px;
+	border: 1px solid var(--color-accent);
+	background-color: rgba(255, 255, 255, 0.03);
+	color: var(--color-light);
+	border-radius: 5px;
+	font-family: var(--font-family);
+	transition: border-color 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+	border-color: var(--color-light);
+	outline: none;
+}

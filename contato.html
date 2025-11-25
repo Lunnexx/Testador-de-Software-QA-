@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<title>Contato e Créditos</title>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="styles.css" />
+		<link rel="icon" href="img/11169585.png" type="png" />
+		<style>
+			/* Estilos específicos para a página de contato */
+			.contact-form form {
+				display: flex;
+				flex-direction: column;
+				max-width: 500px;
+				margin: 30px 0;
+			}
+
+			.contact-form input,
+			.contact-form textarea {
+				padding: 15px;
+				margin-bottom: 20px;
+				border: 1px solid var(--color-accent);
+				background-color: rgba(255, 255, 255, 0.05);
+				color: var(--color-light);
+				border-radius: 5px;
+				font-family: var(--font-family);
+			}
+
+			.contact-form textarea {
+				resize: vertical;
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<div class="logo">Testador de Software (QA)</div>
+				<nav>
+					<ul>
+						<li><a href="index.html">Home</a></li>
+						<li><a href="sobre.html">Sobre</a></li>
+						<li><a href="formacao.html">Formação</a></li>
+						<li><a href="certificacao.html">Certificação</a></li>
+						<li><a href="atuacao.html">Atuação</a></li>
+						<li><a href="creditos.html">Créditos</a></li>
+						<li><a href="contato.html">Contato</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<div class="container">
+				<section id="contato" class="content-section contact-form">
+					<h2>Entre em Contato</h2>
+					<p>
+						Tem dúvidas sobre a carreira ou gostaria de propor uma colaboração?
+						Envie uma mensagem!
+					</p>
+
+					<form>
+						<input type="text" placeholder="Seu Nome" required />
+						<input type="email" placeholder="Seu E-mail" required />
+						<textarea
+							placeholder="Sua Mensagem"
+							rows="5"
+							required
+							style="resize: none"
+						></textarea>
+						<button type="submit" class="cta-button">Enviar Mensagem</button>
+					</form>
+				</section>
+			</div>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>
+					&copy; 2025 QA | Lucas de Souza. Todos os direitos reservados. <br />
+					Trabalho acadêmico sem fins lucrativos
+				</p>
+			</div>
+		</footer>
+		<script src="script.js"></script>
+	</body>
+</html>
